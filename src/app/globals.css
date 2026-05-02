@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 3 7 18;
+  --panel: 10 17 34;
+  --panel-alt: 15 23 42;
+  --text: 241 245 249;
+  --muted: 148 163 184;
+  --accent: 34 211 238;
+  --accent-soft: 14 165 233;
+  --success: 74 222 128;
+  --danger: 251 113 133;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: rgb(var(--text));
+  background:
+    radial-gradient(circle at top left, rgba(34, 211, 238, 0.16), transparent 30%),
+    radial-gradient(circle at top right, rgba(14, 165, 233, 0.12), transparent 24%),
+    linear-gradient(180deg, rgb(var(--bg)) 0%, rgb(2 6 23) 100%);
+  font-family: var(--font-body), sans-serif;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-display), sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(34, 211, 238, 0.25);
+}
+
+@layer components {
+  .panel {
+    background: linear-gradient(180deg, rgba(15, 23, 42, 0.92), rgba(10, 17, 34, 0.9));
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 30px 120px rgba(2, 6, 23, 0.45);
+    backdrop-filter: blur(18px);
+  }
+
+  .surface {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+}
